@@ -1,9 +1,14 @@
 {
   "urls": [
     {
+      "url": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master",
+      "name": "4K可用"
+    }, 
+ {
       "url": "https://9280.kstore.vip/newwex.json",
       "name": "选4K以外更好用"
     }, 
+
  {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
       "name": "牛虎"
