@@ -1,0 +1,1283 @@
+{
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/gom6/RR/main/spider.jar;md5;48c01f41f2295c2fae7ce86df4d5bd68",
+ "wallpaper": "https://t.alcy.cc/pc",
+ "logo": "https://q1.qlogo.cn/g?b=qq&nk=1838555724&s=640",
+ "sites": [
+  {
+   "key": "cy_douban_search",
+   "name": "初忆┃豆瓣搜索",
+   "type": 3,
+   "api": "csp_DoubanSearch",
+   "group": "预告",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "cy_douban",
+   "name": "初忆┃豆瓣荐片",
+   "type": 3,
+   "api": "csp_Douban",
+   "group": "预告",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "cy_fourkmp",
+   "name": "初忆┃4KMP",
+   "type": 3,
+   "api": "csp_FourKMP",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_sikv4k",
+   "name": "初忆┃4K影视",
+   "type": 3,
+   "api": "csp_SiKv4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_mino",
+   "name": "初忆┃MiNO4K",
+   "type": 3,
+   "api": "csp_MiNO",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_gulu",
+   "name": "初忆┃咕噜4K",
+   "type": 3,
+   "api": "csp_Gulu",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hetun",
+   "name": "初忆┃河豚4K",
+   "type": 3,
+   "api": "csp_Hetun",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_mofang4k",
+   "name": "初忆┃魔方4K",
+   "type": 3,
+   "api": "csp_Mofang4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_piandi",
+   "name": "初忆┃片帝4K",
+   "type": 3,
+   "api": "csp_Piandi",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_yidong4k",
+   "name": "初忆┃移动4K",
+   "type": 3,
+   "api": "csp_Yidong4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_tiantang",
+   "name": "初忆┃天堂4K",
+   "type": 3,
+   "api": "csp_Tiantang",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_banyue4k",
+   "name": "初忆┃半月4K",
+   "type": 3,
+   "api": "csp_BanYue4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_miaokan4k",
+   "name": "初忆┃秒看4K",
+   "type": 3,
+   "api": "csp_MiaoKan4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kakayingshi",
+   "name": "初忆┃咖啡4K",
+   "type": 3,
+   "api": "csp_KaFei4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_huayi",
+   "name": "初忆┃华谊4K",
+   "type": 3,
+   "api": "csp_HuaYi4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_juzhi",
+   "name": "初忆┃橘汁4K",
+   "type": 3,
+   "api": "csp_JuZhi4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_bubu",
+   "name": "初忆┃布布4K",
+   "type": 3,
+   "api": "csp_BuBu4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_emby",
+   "name": "初忆┃Emby4K",
+   "type": 3,
+   "api": "csp_Emby",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_duoduo",
+   "name": "初忆┃多多4K",
+   "type": 3,
+   "api": "csp_DuoDuo",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_yezi",
+   "name": "初忆┃椰子4K",
+   "type": 3,
+   "api": "csp_YeZi",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_pomo4k",
+   "name": "初忆┃Pomo4K",
+   "type": 3,
+   "api": "csp_Pomo4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_muou4k",
+   "name": "初忆┃木偶4K",
+   "type": 3,
+   "api": "csp_MuOu4K",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hjpan",
+   "name": "初忆┃花卷",
+   "type": 3,
+   "api": "csp_HuaJuanPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kypan",
+   "name": "初忆┃快映",
+   "type": 3,
+   "api": "csp_KuaiYingPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_wopan",
+   "name": "初忆┃玩偶",
+   "type": 3,
+   "api": "csp_WanOuPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_ogpan",
+   "name": "初忆┃欧歌",
+   "type": 3,
+   "api": "csp_OuGePan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_mopan",
+   "name": "初忆┃木偶",
+   "type": 3,
+   "api": "csp_MuOuPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_ddpan",
+   "name": "初忆┃多多",
+   "type": 3,
+   "api": "csp_DuoDuoPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hbpan",
+   "name": "初忆┃虎斑",
+   "type": 3,
+   "api": "csp_HuBanPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kishuto",
+   "name": "初忆┃4K聚合",
+   "type": 3,
+   "api": "csp_Kishuto",
+   "group": "聚合",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_wupingtai",
+   "name": "初忆┃官方聚合",
+   "type": 3,
+   "api": "csp_CyWuPingTai",
+   "group": "聚合",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_wangpanjuhe",
+   "name": "初忆┃网盘聚合",
+   "type": 3,
+   "api": "csp_WangPanJuHe",
+   "group": "聚合",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_fengye",
+   "name": "初忆┃枫叶影视",
+   "type": 3,
+   "api": "csp_FengYe",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_bdys",
+   "name": "初忆┃BD影视",
+   "type": 3,
+   "api": "csp_BDYS",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_qiyou",
+   "name": "初忆┃奇优影视",
+   "type": 3,
+   "api": "csp_Qiyou",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_didahd",
+   "name": "初忆┃嘀嗒影视",
+   "type": 3,
+   "api": "csp_Didahd",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dmxq",
+   "name": "初忆┃大米星球",
+   "type": 3,
+   "api": "csp_DaMiXingQiu",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_ncat",
+   "name": "初忆┃网飞猫",
+   "type": 3,
+   "api": "csp_Ncat",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_wasu",
+   "name": "初忆┃华数",
+   "type": 3,
+   "api": "csp_Huasu",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_zyt",
+   "name": "初忆┃FreeOK",
+   "type": 3,
+   "api": "csp_FreeOK",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "cy_xin6v",
+   "name": "初忆┃新6V",
+   "type": 3,
+   "api": "csp_Xin6v",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jisuzhuiju",
+   "name": "初忆┃极速追剧",
+   "type": 3,
+   "api": "csp_JiSuZhuiJu",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hanjutv",
+   "name": "初忆┃韩剧TV",
+   "type": 3,
+   "api": "csp_HanJuTV",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dushe",
+   "name": "初忆┃毒舌电影",
+   "type": 3,
+   "api": "csp_DuShe",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_zip0",
+   "name": "初忆┃ZIP0",
+   "type": 3,
+   "api": "csp_Zip0",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kankanya",
+   "name": "初忆┃看看鸭",
+   "type": 3,
+   "api": "csp_KanKanYa",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hellosht",
+   "name": "初忆┃K1影视",
+   "type": 3,
+   "api": "csp_Hellosht",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_y5",
+   "name": "初忆┃Y5影视",
+   "type": 3,
+   "api": "csp_Y5",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dsx",
+   "name": "初忆┃大师兄影视",
+   "type": 3,
+   "api": "csp_DsxApp",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_daishu",
+   "name": "初忆┃袋鼠影视",
+   "type": 3,
+   "api": "csp_DaiShu",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dbku",
+   "name": "初忆┃独播库",
+   "type": 3,
+   "api": "csp_Dbku",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hqdianbo",
+   "name": "初忆┃高清点播",
+   "type": 3,
+   "api": "csp_HQDianBo",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_gz",
+   "name": "初忆┃瓜子2K",
+   "type": 3,
+   "api": "csp_GZ",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jianpian",
+   "name": "初忆┃荐片影视",
+   "type": 3,
+   "api": "csp_JianPian",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jbd",
+   "name": "初忆┃金牌影视",
+   "type": 3,
+   "api": "csp_JBD",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kanju",
+   "name": "初忆┃看剧AI",
+   "type": 3,
+   "api": "csp_KanjuAI",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kanjume",
+   "name": "初忆┃看剧么",
+   "type": 3,
+   "api": "csp_KanJuMe",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "cy_luoxue",
+   "name": "初忆┃洛雪TV",
+   "type": 3,
+   "api": "csp_LuoXueTV",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_nfgc",
+   "name": "初忆┃奈飞工厂",
+   "type": 3,
+   "api": "csp_Nfgc",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_nongmin",
+   "name": "初忆┃农民影视",
+   "type": 3,
+   "api": "csp_NongMin",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_qiwei",
+   "name": "初忆┃七味",
+   "type": 3,
+   "api": "csp_QiWei",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_rebo",
+   "name": "初忆┃热播APP",
+   "type": 3,
+   "api": "csp_ReBoApp",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jumi",
+   "name": "初忆┃剧迷APP",
+   "type": 3,
+   "api": "csp_JuMiApp",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_rejutv",
+   "name": "初忆┃热剧TV",
+   "type": 3,
+   "api": "csp_ReJuTV",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_saohuo",
+   "name": "初忆┃骚火影视",
+   "type": 3,
+   "api": "csp_SaoHuo",
+   "group": "影视",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "cy_souju",
+   "name": "初忆┃搜剧AI",
+   "type": 3,
+   "api": "csp_SouJuAI",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_tegou",
+   "name": "初忆┃特狗影视",
+   "type": 3,
+   "api": "csp_Tegou",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_wangfei",
+   "name": "初忆┃网飞TV",
+   "type": 3,
+   "api": "csp_WfTV",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_xiaolu",
+   "name": "初忆┃小鹿快看",
+   "type": 3,
+   "api": "csp_XiaoLuKuaiKan",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_xiaoji",
+   "name": "初忆┃小鸡看看",
+   "type": 3,
+   "api": "csp_Xiaoji",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_xpg",
+   "name": "初忆┃小苹果",
+   "type": 3,
+   "api": "csp_Xpg",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_xinshixun",
+   "name": "初忆┃新视讯",
+   "type": 3,
+   "api": "csp_XinShiXun",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": null,
+   "group": "影视",
+   "filterable": 1
+  },
+  {
+   "key": "cy_yingxiang",
+   "name": "初忆┃映像星球",
+   "type": 3,
+   "api": "csp_YingXiang",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_yutang",
+   "name": "初忆┃鱼塘影视",
+   "type": 3,
+   "api": "csp_Yutang",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_yunbo808",
+   "name": "初忆┃云播",
+   "type": 3,
+   "api": "csp_YunBo",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_zjdr",
+   "name": "初忆┃追剧达人",
+   "type": 3,
+   "api": "csp_Zjdr",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jqq",
+   "name": "初忆┃剧圈圈",
+   "type": 3,
+   "api": "csp_JuQuanQuan",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hhk4k",
+   "name": "初忆┃好好看",
+   "type": 3,
+   "api": "csp_HaoHaoKan",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hudie",
+   "name": "初忆┃蝴蝶影视",
+   "type": 3,
+   "api": "csp_HuDieYingShi",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_moviehunter",
+   "name": "初忆┃电影猎手",
+   "type": 3,
+   "api": "csp_MovieHunter",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_ysdq",
+   "name": "初忆┃影视大全",
+   "type": 3,
+   "api": "csp_YingShiDaQuan",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_tvb",
+   "name": "初忆┃TVB云播",
+   "type": 3,
+   "api": "csp_TvbYunBo",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hongguo",
+   "name": "初忆┃红果短剧",
+   "type": 3,
+   "api": "csp_HongGuo",
+   "group": "短剧",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hongguo_bak",
+   "name": "初忆┃红果短剧2",
+   "type": 3,
+   "api": "csp_HongGuoBak",
+   "group": "短剧",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_agekkk",
+   "name": "初忆┃4K动漫",
+   "type": 3,
+   "api": "csp_AgeKKK",
+   "group": "动漫",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_girigiri",
+   "name": "初忆┃GiriGiri爱动漫",
+   "type": 3,
+   "api": "csp_Girigiri",
+   "group": "动漫",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_mifun",
+   "name": "初忆┃MiFun动漫",
+   "type": 3,
+   "api": "csp_MiFun",
+   "group": "动漫",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dmbs",
+   "name": "初忆┃动漫巴士",
+   "type": 3,
+   "api": "csp_DongManBaShi",
+   "group": "动漫",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dmghg",
+   "name": "初忆┃共和动漫",
+   "type": 3,
+   "api": "csp_Dmghg",
+   "group": "动漫",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_xifan",
+   "name": "初忆┃稀饭动漫",
+   "type": 3,
+   "api": "csp_Xifan",
+   "group": "动漫",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jcy",
+   "name": "初忆┃囧次元",
+   "type": 3,
+   "api": "csp_JiongCiYuan",
+   "group": "动漫",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kafei",
+   "name": "初忆┃咖啡体育",
+   "type": 3,
+   "api": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/kfty.py?ref=master",
+   "group": "直播",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_cctv",
+   "name": "初忆┃央卫视频",
+   "type": 3,
+   "api": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/cctv.py?ref=master",
+   "group": "直播",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  }
+ ],
+ "lives": [
+  {
+   "name": "直播1",
+   "type": "0",
+   "pass": true,
+   "url": "http://1.94.31.214/live/live9/dgtv.txt"
+  },
+  {
+   "name": "直播2",
+   "type": "0",
+   "pass": true,
+   "url": "https://raw.giteeusercontent.com/kent110/tv/raw/master/%E4%B8%8A%E6%B5%B7%E7%94%B5%E4%BF%A1.txt"
+  },
+  {
+   "name": "直播3",
+   "type": "0",
+   "pass": true,
+   "url": "https://16268.kstore.space/ylyq.txt"
+  },
+  {
+   "name": "直播4",
+   "type": "0",
+   "pass": true,
+   "url": "http://xiang.hyperphp.com/quan.txt"
+  },
+  {
+   "name": "直播5",
+   "type": "0",
+   "pass": true,
+   "url": "https://live.zbds.top/tv/iptv4.txt"
+  },
+  {
+   "name": "直播6",
+   "type": "0",
+   "pass": true,
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/tianze889/dstvupn/refs/heads/main/tvupan.txt"
+  }
+ ],
+ "parses": [
+  {
+   "name": "4K解析",
+   "type": "1",
+   "url": "http://zhuimi.xn--v4q818bf34b.com/moyu/zhuimi?token=gKZXJs5f&url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇异",
+     "iqiyi",
+     "youku",
+     "优酷",
+     "bilibili",
+     "哔哩哔哩",
+     "yk",
+     "mgtv",
+     "芒果"
+    ]
+   }
+  },
+  {
+   "name": "极速解析",
+   "type": 0,
+   "url": "https://jx.xmflv.com/?url="
+  },
+  {
+   "name": "备用解析",
+   "type": 0,
+   "url": "https://jiexi.789jiexi.com/?url="
+  }
+ ],
+ "flags": [
+  "youku",
+  "qq",
+  "iqiyi",
+  "letv",
+  "sohu",
+  "tudou",
+  "pptv",
+  "mgtv",
+  "wasu",
+  "bilibili",
+  "cntv",
+  "xigua",
+  "douyin"
+ ],
+ "ijk": [
+  {
+   "group": "硬解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-all-videos",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-sync",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 4,
+     "name": "max-buffer-size",
+     "value": "5242880"
+    },
+    {
+     "category": 4,
+     "name": "packet-buffering",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "reconnect",
+     "value": "5"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "2"
+    },
+    {
+     "category": 2,
+     "name": "skip_loop_filter",
+     "value": "8"
+    },
+    {
+     "category": 2,
+     "name": "skip_frame",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "sync-audio",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "group": "软解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 4,
+     "name": "max-buffer-size",
+     "value": "5242880"
+    },
+    {
+     "category": 4,
+     "name": "packet-buffering",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "reconnect",
+     "value": "5"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "2"
+    },
+    {
+     "category": 2,
+     "name": "skip_loop_filter",
+     "value": "16"
+    },
+    {
+     "category": 2,
+     "name": "skip_frame",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "sync-audio",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    }
+   ]
+  }
+ ],
+ "ads": [
+  "mimg.0c1q0l.cn",
+  "www.googletagmanager.com",
+  "www.google-analytics.com",
+  "mc.usihnbcq.cn",
+  "mg.g1mm3d.cn",
+  "mscs.svaeuzh.cn",
+  "cnzz.hhttm.top",
+  "tp.vinuxhome.com",
+  "cnzz.mmstat.com",
+  "www.baihuillq.com",
+  "s23.cnzz.com",
+  "z3.cnzz.com",
+  "c.cnzz.com",
+  "stj.v1vo.top",
+  "z12.cnzz.com",
+  "img.mosflower.cn",
+  "tips.gamevvip.com",
+  "ehwe.yhdtns.com",
+  "xdn.cqqc3.com",
+  "www.jixunkyy.cn",
+  "sp.chemacid.cn",
+  "hm.baidu.com",
+  "s9.cnzz.com",
+  "z6.cnzz.com",
+  "um.cavuc.com",
+  "mav.mavuz.com",
+  "wofwk.aoidf3.com",
+  "z5.cnzz.com",
+  "xc.hubeijieshikj.cn",
+  "tj.tianwenhu.com",
+  "xg.gars57.cn",
+  "k.jinxiuzhilv.com",
+  "ppl.xunzhuo123.com",
+  "xomk.jiangjunmh.top",
+  "img.xunzhuo123.com",
+  "z1.cnzz.com",
+  "s13.cnzz.com",
+  "xg.huataisangao.cn",
+  "z7.cnzz.com",
+  "z2.cnzz.com",
+  "s96.cnzz.com",
+  "q11.cnzz.com",
+  "thy.dacedsfa.cn",
+  "xg.whsbpw.cn",
+  "s19.cnzz.com",
+  "z8.cnzz.com",
+  "s4.cnzz.com",
+  "f5w.as12df.top",
+  "www.92424.cn",
+  "k.wudejia.com",
+  "vivovip.mmszxc.top",
+  "qiu.xixiqiu.com",
+  "cdnjs.hnfenxun.com",
+  "cms.qdwght.com"
+ ]
+}
