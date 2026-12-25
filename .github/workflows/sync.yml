@@ -55,7 +55,8 @@ print(m.group(1) if m else '')
           md5 = ';md5;' + m.group(1) if m else ''
           repo = os.environ['REPO']
           branch = os.environ.get('BRANCH') or 'main'
-          orig['spider'] = f'https://ghproxy.net/https://raw.githubusercontent.com/{repo}/{branch}/spider.jar{md5}'
+          owner = repo.split('/')[0]
+          orig['spider'] = f'https://{owner}.github.io/{repo.split("/")[1]}/spider.jar{md5}'
           with open('api.json', 'w', encoding='utf-8') as f:
               json.dump(orig, f, ensure_ascii=False, indent=1)
           print('spider =', orig['spider'])
