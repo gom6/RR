@@ -1,4 +1,4 @@
-name: Sync TVBox Config
+name: Sync TVBox Config (cykj)
 
 on:
   push:
@@ -22,54 +22,49 @@ jobs:
         run: |
           curl -fsSL --retry 3 --connect-timeout 20 -m 120 \
             'https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master' \
-            -o api.orig.json
-          python3 -c "import json; json.load(open('api.orig.json', encoding='utf-8')); print('api.orig.json OK')"
+            -o cykj/api.orig.json
+          python3 -c "import json; json.load(open('cykj/api.orig.json', encoding='utf-8')); print('api.orig.json OK')"
 
       - name: Fetch upstream spider.jar and verify MD5
         run: |
-          EXPECTED_MD5=$(python3 -c "
-import json, re
-s = json.load(open('api.orig.json', encoding='utf-8')).get('spider', '')
-m = re.search(r';md5;([0-9a-fA-F]{32})', s)
-print(m.group(1) if m else '')
-")
           curl -fsSL --retry 3 --connect-timeout 20 -m 900 \
-            'https://gitea.com/cycy/tvbox/raw/branch/main/spider.jar' -o spider.jar.new
-          ACTUAL_MD5=$(md5sum spider.jar.new | awk '{print $1}')
-          echo "expected=$EXPECTED_MD5 actual=$ACTUAL_MD5"
-          if [ -n "$EXPECTED_MD5" ] && [ "$EXPECTED_MD5" != "$ACTUAL_MD5" ]; then
-            echo "MD5 mismatch, abort" >&2
-            exit 1
-          fi
-          mv spider.jar.new spider.jar
+            'https://gitea.com/cycy/tvbox/raw/branch/main/spider.jar' -o cykj/spider.jar.new
+          python3 - <<'PYCODE'
+          import json, re, hashlib, os, sys
+          orig = json.load(open('cykj/api.orig.json', encoding='utf-8'))
+          m = re.search(r';md5;([0-9a-fA-F]{32})', orig.get('spider', ''))
+          expected = m.group(1) if m else ''
+          actual = hashlib.md5(open('cykj/spider.jar.new', 'rb').read()).hexdigest()
+          print('expected=' + expected + ' actual=' + actual)
+          if expected and expected != actual:
+              sys.exit('MD5 mismatch, abort')
+          os.replace('cykj/spider.jar.new', 'cykj/spider.jar')
+          PYCODE
 
       - name: Build accelerated api.json
         env:
           REPO: ${{ github.repository }}
-          BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          python3 - <<'PY'
+          python3 - <<'PYCODE'
           import json, os, re
-          orig = json.load(open('api.orig.json', encoding='utf-8'))
+          orig = json.load(open('cykj/api.orig.json', encoding='utf-8'))
           m = re.search(r';md5;([0-9a-fA-F]{32})', orig.get('spider', ''))
           md5 = ';md5;' + m.group(1) if m else ''
-          repo = os.environ['REPO']
-          branch = os.environ.get('BRANCH') or 'main'
-          owner = repo.split('/')[0]
-          orig['spider'] = f'https://{owner}.github.io/{repo.split("/")[1]}/spider.jar{md5}'
-          with open('api.json', 'w', encoding='utf-8') as f:
+          owner, name = os.environ['REPO'].split('/')
+          orig['spider'] = f'https://{owner}.github.io/{name}/cykj/spider.jar{md5}'
+          with open('cykj/api.json', 'w', encoding='utf-8') as f:
               json.dump(orig, f, ensure_ascii=False, indent=1)
           print('spider =', orig['spider'])
-          PY
+          PYCODE
 
       - name: Commit if changed
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add api.json api.orig.json spider.jar
+          git add cykj/api.json cykj/api.orig.json cykj/spider.jar
           if git diff --cached --quiet; then
             echo 'No changes to commit'
             exit 0
           fi
-          git commit -m "chore: sync upstream tvbox config $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -m "chore: sync upstream tvbox config (cykj) $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
